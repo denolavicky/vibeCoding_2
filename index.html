@@ -1,62 +1,114 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
+    <!-- Character encoding for proper text rendering -->
     <meta charset="UTF-8">
+
+    <!-- Makes the site responsive on all devices -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Page title shown in browser tab -->
     <title>Modern Product Gallery</title>
+
+    <!-- External CSS file for styling -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
+    <!-- Header section containing theme toggle button -->
     <header class="header">
+        <!-- Button to switch between light and dark mode -->
         <button id="theme-toggle" class="btn-toggle" aria-label="Toggle Theme">
+
+            <!-- Sun icon for light mode -->
             <span class="sun-icon">☀️</span>
+
+            <!-- Moon icon for dark mode -->
             <span class="moon-icon">🌙</span>
         </button>
     </header>
 
+    <!-- Main content area -->
     <main class="container">
+
+        <!-- Grid layout for product cards -->
         <div class="product-grid">
+
+            <!-- Product Card 1 -->
             <article class="card" style="--delay: 0.1s">
+
+                <!-- Image container for styling/hover effects -->
                 <div class="card-image-container">
-                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=600" alt="Product 1" class="card-image">
+                    <img 
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=600" 
+                        alt="Product 1" 
+                        class="card-image"
+                    >
                 </div>
+
+                <!-- Card text content -->
                 <div class="card-content">
+
+                    <!-- Product title -->
                     <h2 class="card-title">Precision Watch</h2>
-                    <p class="card-description">Minimalist design meets Swiss engineering for the modern professional.</p>
+
+                    <!-- Product description -->
+                    <p class="card-description">
+                        Minimalist design meets Swiss engineering for the modern professional.
+                    </p>
+
+                    <!-- Action button -->
                     <button class="btn-details">View Details</button>
                 </div>
             </article>
 
+            <!-- Product Card 2 -->
             <article class="card" style="--delay: 0.2s">
+
                 <div class="card-image-container">
-                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=600" alt="Product 2" class="card-image">
+                    <img 
+                        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=600" 
+                        alt="Product 2" 
+                        class="card-image"
+                    >
                 </div>
+
                 <div class="card-content">
                     <h2 class="card-title">Studio Headphones</h2>
-                    <p class="card-description">Immersive spatial audio with industry-leading noise cancellation technology.</p>
+                    <p class="card-description">
+                        Immersive spatial audio with industry-leading noise cancellation technology.
+                    </p>
                     <button class="btn-details">View Details</button>
                 </div>
             </article>
 
+            <!-- Product Card 3 -->
             <article class="card" style="--delay: 0.3s">
-    <div class="card-image-container">
-        <img 
-            src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=800" 
-            alt="Vintage Analog Camera" 
-            class="card-image"
-            loading="lazy"
-        >
-    </div>
-    <div class="card-content">
-        <h2 class="card-title">Analog Camera</h2>
-        <p class="card-description">Capture memories in their purest form with our classic 35mm film series.</p>
-        <button class="btn-details">View Details</button>
-    </div>
-</article>
+
+                <div class="card-image-container">
+                    <img 
+                        src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=800" 
+                        alt="Vintage Analog Camera" 
+                        class="card-image"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="card-content">
+                    <h2 class="card-title">Analog Camera</h2>
+                    <p class="card-description">
+                        Capture memories in their purest form with our classic 35mm film series.
+                    </p>
+                    <button class="btn-details">View Details</button>
+                </div>
+            </article>
+
         </div>
     </main>
 
+    <!-- External JavaScript file for interactions (like theme toggle, animations, etc.) -->
     <script src="script.js"></script>
+
 </body>
 </html>
