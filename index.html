@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Product Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <button id="theme-toggle" class="btn-toggle" aria-label="Toggle Theme">
+            <span class="sun-icon">☀️</span>
+            <span class="moon-icon">🌙</span>
+        </button>
+    </header>
+
+    <main class="container">
+        <div class="product-grid">
+            <article class="card" style="--delay: 0.1s">
+                <div class="card-image-container">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&q=80&w=600" alt="Product 1" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h2 class="card-title">Precision Watch</h2>
+                    <p class="card-description">Minimalist design meets Swiss engineering for the modern professional.</p>
+                    <button class="btn-details">View Details</button>
+                </div>
+            </article>
+
+            <article class="card" style="--delay: 0.2s">
+                <div class="card-image-container">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&q=80&w=600" alt="Product 2" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h2 class="card-title">Studio Headphones</h2>
+                    <p class="card-description">Immersive spatial audio with industry-leading noise cancellation technology.</p>
+                    <button class="btn-details">View Details</button>
+                </div>
+            </article>
+
+            <article class="card" style="--delay: 0.3s">
+    <div class="card-image-container">
+        <img 
+            src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=800" 
+            alt="Vintage Analog Camera" 
+            class="card-image"
+            loading="lazy"
+        >
+    </div>
+    <div class="card-content">
+        <h2 class="card-title">Analog Camera</h2>
+        <p class="card-description">Capture memories in their purest form with our classic 35mm film series.</p>
+        <button class="btn-details">View Details</button>
+    </div>
+</article>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
